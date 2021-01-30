@@ -24,6 +24,8 @@ _The best example of a launching machine is the paper airplane launcher._
 |2|Breadboard (generic)|![Image](https://www.newark.com/productimages/standard/en_US/5152623.jpg)|
 |3|General Purpose Transistor|![Image](https://www.newark.com/productimages/standard/en_US/58K2047-40.jpg)
 |4|Jumper Wire (Generic)|![Image](https://www.newark.com/productimages/standard/en_US/88W2571-40.jpg)|
+|5|DC Motor|![Image](https://potentiallabs.com/cart/image/cache/catalog/nov-dec/419viMKXWyL._SX425_-800x800.jpg)|
+
 
 
 
