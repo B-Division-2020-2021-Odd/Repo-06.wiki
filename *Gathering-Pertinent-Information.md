@@ -21,9 +21,9 @@ _The best example of a launching machine is the paper airplane launcher._
 |Sl.No|Components|Image|
 |-----|----------|-----|
 |1|ARDUINO MKR1000 WIFI|![Image](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/b/abx00004_featured.jpg)
-|2|Breadboard (generic)|![Image](https://www.newark.com/productimages/standard/en_US/5152623.jpg)|
-|3|General Purpose Transistor|![Image](https://www.newark.com/productimages/standard/en_US/58K2047-40.jpg)
-|4|Jumper Wire (Generic)|![Image](https://www.newark.com/productimages/standard/en_US/88W2571-40.jpg)|
+|2|Breadboard (generic)||
+|3|General Purpose Transistor||
+|4|Jumper Wire (Generic)||
 |5|DC Motor|![Image](https://potentiallabs.com/cart/image/cache/catalog/nov-dec/419viMKXWyL._SX425_-800x800.jpg)|
 
 
