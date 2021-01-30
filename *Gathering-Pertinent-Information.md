@@ -14,8 +14,7 @@ _Marsa toy industries is interested in coming up with their new range of toys wi
 ### ***Information Regarding Automatic Launching Toy***
 
 _Automatic Launching Toy is a machine which automatically launches various items like balls, paper airplane, rubber band, match sticks and similar items._
-_The best example of a launching machine is the ball launcher which is used by cricketers for batting practice under the nets. Similarly, we will be designing a toy which automatically launches a ball._
-
+_The best example of a launching machine is the paper airplane launcher._
 
 
 
