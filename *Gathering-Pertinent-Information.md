@@ -26,6 +26,9 @@ _The best example of a launching machine is the paper airplane launcher._
 |4|Jumper Wire (Generic)|![ELE ANT 31087756_1505975878086](https://user-images.githubusercontent.com/77365058/106361122-3f8b0980-6342-11eb-8b2c-0d9ed0327bba.jpg)|
 |5|DC Motor|![Image](https://potentiallabs.com/cart/image/cache/catalog/nov-dec/419viMKXWyL._SX425_-800x800.jpg)|
 
+References:
+Arduino: https://create.arduino.cc/projecthub/jonathanmv/alexa-launch-a-paper-plane-acf175
+YouTube: https://youtu.be/-kt4p89OAVU
 
 
 
