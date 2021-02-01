@@ -27,7 +27,7 @@ _The best example of a launching machine is the paper airplane launcher._
 |5|DC Motor|![Image](https://potentiallabs.com/cart/image/cache/catalog/nov-dec/419viMKXWyL._SX425_-800x800.jpg)|
 
 References:
-1. Arduino: https://create.arduino.cc/projecthub/jonathanmv/alexa-launch-a-paper-plane-acf175
+1. Arduino: https://create.arduino.cc/
 1. YouTube: https://youtu.be/-kt4p89OAVU
 
 
