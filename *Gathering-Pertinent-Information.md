@@ -20,7 +20,7 @@ _The best example of a launching machine is the paper airplane launcher._
 
 |Sl.No|Components|Image|
 |-----|----------|-----|
-|1|ARDUINO MKR1000 WIFI|![Image](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/b/abx00004_featured.jpg)
+|1|ARDUINO MEGA 2560|![Image](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/b/abx00004_featured.jpg)
 |2|Breadboard (generic)|![general breadboard](https://user-images.githubusercontent.com/77365058/106360985-7a407200-6341-11eb-9ee5-138287262e1c.jpg)|
 |3|General Purpose Transistor|![general purpose transistor](https://user-images.githubusercontent.com/77365058/106361044-cf7c8380-6341-11eb-9b8f-7c17f60afc7b.jpg)|
 |4|Jumper Wire (Generic)|![ELE ANT 31087756_1505975878086](https://user-images.githubusercontent.com/77365058/106361122-3f8b0980-6342-11eb-8b2c-0d9ed0327bba.jpg)|
